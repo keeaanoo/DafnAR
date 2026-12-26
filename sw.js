@@ -1,5 +1,5 @@
-const CACHE_NAME = 'islamic-burial-ar-v2'
-const BASE_PATH = '/islamic-burial-ar/'
+const CACHE_NAME = 'dafn-ar-v1'
+const BASE_PATH = '/DafnAR/'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
