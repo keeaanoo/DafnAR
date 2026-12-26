@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ChevronLeft, ChevronUp, ChevronDown, Maximize2, RotateCw, ZoomIn, ZoomOut, RotateCcw, BookOpen } from 'lucide-react'
+import ContrastSettings from '../components/ContrastSettings'
 import 'aframe-extras'
 import targetsMind from '../assets/targets.mind?url'
 import gltf from '../assets/model-backup-textured.gltf?url'
@@ -220,7 +221,7 @@ const AR = () => {
             <div className="mt-2.5 space-y-2.5">
               {currentStep === -1 ? (
                 <>
-                  <p className="text-sm text-[#777777] leading-relaxed">
+                  <p className="text-sm text-[#595959] leading-relaxed">
                     Pelajari prosedur pemakaman sesuai syariat Islam melalui demonstrasi 3D interaktif.
                   </p>
                   <div className="mt-2 flex items-center gap-2 text-[#46A302] text-xs font-extrabold">
@@ -236,7 +237,7 @@ const AR = () => {
                     </span>
                     <div className="flex-1 mx-3 h-2.5 bg-[#F7F7F7] border border-[#E5E5E5] rounded-full overflow-hidden">
                       <div 
-                        className="h-full bg-[#58CC02] rounded-full transition-all duration-300"
+                        className="h-full bg-[#58CC02] progress-shiny-fill rounded-full transition-all duration-300"
                         style={{ width: `${((currentStep + 1) / steps.length) * 100}%` }}
                       />
                     </div>
@@ -266,7 +267,7 @@ const AR = () => {
   }
 
   return (
-    <div className="relative w-screen h-screen">
+    <main id="main-content" tabIndex="-1" className="relative w-screen h-dvh overflow-hidden">
       <a-scene
         ref={sceneRef}
         mindar-image={`imageTargetSrc: ${targetsMind}; filterMinCF:0.001; filterBeta:0.001; uiScanning:no;`}
@@ -299,7 +300,7 @@ const AR = () => {
         <button
           onClick={() => {
             stopAr()
-            navigate('/home')
+            navigate('/beranda')
           }}
           className="btn-duo-secondary px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 cursor-pointer"
         >
@@ -307,9 +308,9 @@ const AR = () => {
           <span>Kembali</span>
         </button>
         <h1 className="text-base md:text-lg font-black tracking-tight text-[#3C3C3C]">
-          Islamic Burial <span className="text-[#58CC02]">AR</span>
+          Dafn <span className="text-[#58CC02]">AR</span>
         </h1>
-        <div className="w-16" />
+        <ContrastSettings compact />
       </div>
 
       {/* Card retractable */}
@@ -319,7 +320,7 @@ const AR = () => {
       {arError ? (
         <div className="absolute inset-x-4 bottom-24 z-50 bg-white border-2 border-[#EA2B2B] rounded-2xl p-4 shadow-xl space-y-2">
           <p className="font-extrabold text-sm text-[#EA2B2B]">Kamera atau WebAR tidak dapat diakses</p>
-          <p className="text-xs text-[#777777]">
+          <p className="text-xs text-[#595959]">
             Pastikan izin kamera diaktifkan atau gunakan materi pembelajaran non-AR sebagai alternatif.
           </p>
           <button
@@ -344,7 +345,7 @@ const AR = () => {
 
       {/* 3D Model Controls */}
       {currentStep !== -1 && (
-        <div className="absolute right-3 bottom-24 z-40 flex flex-col gap-2">
+        <div className="absolute right-3 top-2/3 -translate-y-1/2 z-40 flex flex-col gap-2">
           <button
             onClick={() => setRotationY((r) => (r + 45) % 360)}
             className="w-10 h-10 rounded-xl bg-white/95 border-2 border-[#E5E5E5] flex items-center justify-center shadow cursor-pointer"
@@ -384,13 +385,16 @@ const AR = () => {
       )}
 
       {/* Navigation buttons */}
-      <div className="absolute bottom-6 left-0 right-0 flex justify-center gap-3 px-4 z-50">
+      <div
+        className="absolute left-0 right-0 flex justify-center gap-3 px-4 z-50"
+        style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 12px)' }}
+      >
         {currentStep === -1 ? (
           <button
             onClick={() => setCurrentStep(0)}
             className="btn-duo-primary px-10 py-3 rounded-2xl text-base font-extrabold cursor-pointer shadow-lg"
           >
-            Mulai Simulasi
+            Mulai
           </button>
         ) : (
           <>
@@ -423,7 +427,7 @@ const AR = () => {
           </>
         )}
       </div>
-    </div>
+    </main>
   )
 }
 
