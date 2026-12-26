@@ -175,7 +175,7 @@ Belum ada file lisensi yang ditetapkan pada repository ini. Pastikan hak penggun
 
 <div align="center">
 
-Dikembangkan sebagai proyek Tugas Akhir — Grafika Komputer
+
 
 [⬆ Kembali ke atas](#dafn-ar)
 
