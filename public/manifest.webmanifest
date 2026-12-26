@@ -2,15 +2,15 @@
   "name": "Dafn AR",
   "short_name": "Dafn AR",
   "description": "Platform edukasi WebAR Islami untuk mempelajari tata cara penguburan jenazah secara interaktif.",
-  "start_url": "/islamic-burial-ar/",
-  "scope": "/islamic-burial-ar/",
+  "start_url": "/DafnAR/",
+  "scope": "/DafnAR/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FFFFFF",
   "theme_color": "#58CC02",
   "icons": [
     {
-      "src": "/islamic-burial-ar/logo.svg",
+      "src": "/DafnAR/logo.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

@@ -43,7 +43,7 @@ function DocumentTitle() {
 const App = () => {
   return (
     <ContrastProvider>
-      <BrowserRouter basename="/islamic-burial-ar/">
+      <BrowserRouter basename="/DafnAR/">
         <DocumentTitle />
         <Routes>
           <Route

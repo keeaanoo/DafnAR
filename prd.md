@@ -1,7 +1,7 @@
 # Product Requirements Document (PRD) — Islamic Burial AR
 
 > **Status:** Draft (Initial Template)  
-> **Repository:** `react-ar` (`islamic-burial-ar`)  
+> **Repository:** `DafnAR`
 > **Tech Stack:** React 19, Vite, Tailwind CSS v4, shadcn/ui (Radix UI), React Router, A-Frame (`aframe-extras`), GitHub Pages
 
 ---

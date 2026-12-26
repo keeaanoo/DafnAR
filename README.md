@@ -10,9 +10,9 @@
     visual, dan mudah diakses langsung melalui browser.
   </p>
 
-  [Buka Demo](https://keeaanoo.github.io/islamic-burial-ar/) ·
+  [Buka Demo](https://keeaanoo.github.io/DafnAR/) ·
   [Panduan Penggunaan](#panduan-penggunaan) ·
-  [Laporkan Masalah](https://github.com/keeaanoo/islamic-burial-ar/issues)
+  [Laporkan Masalah](https://github.com/keeaanoo/DafnAR/issues)
 
   <br />
 
@@ -87,8 +87,8 @@ flowchart LR
 ### Instalasi Lokal
 
 ```bash
-git clone https://github.com/keeaanoo/islamic-burial-ar.git
-cd islamic-burial-ar
+git clone https://github.com/keeaanoo/DafnAR.git
+cd DafnAR
 npm install
 npm run dev
 ```
@@ -96,7 +96,7 @@ npm run dev
 Buka alamat lokal yang ditampilkan Vite, biasanya:
 
 ```text
-http://localhost:5173/islamic-burial-ar/
+http://localhost:5173/DafnAR/
 ```
 
 ### Menggunakan WebAR
@@ -143,7 +143,7 @@ src/
 
 ## Deployment GitHub Pages
 
-Proyek ini menggunakan base path `/islamic-burial-ar/` pada konfigurasi Vite dan React Router.
+Proyek ini menggunakan base path `/DafnAR/` pada konfigurasi Vite dan React Router.
 
 ```bash
 npm run build
@@ -152,7 +152,7 @@ npm run deploy
 
 Setelah deployment, buka:
 
-**https://keeaanoo.github.io/islamic-burial-ar/**
+**https://keeaanoo.github.io/DafnAR/**
 
 Pastikan source GitHub Pages telah mengarah ke branch atau alur deployment yang digunakan pada repository.
 
