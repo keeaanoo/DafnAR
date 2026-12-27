@@ -87,7 +87,7 @@ flowchart LR
 ### Instalasi Lokal
 
 ```bash
-git clone https://github.com/keeaanoo/islamic-burial-ar.git
+git clone https://github.com/keeaanoo/DafnAR.git
 cd islamic-burial-ar
 npm install
 npm run dev
