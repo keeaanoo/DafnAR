@@ -143,7 +143,7 @@ src/
 
 ## Deployment GitHub Pages
 
-Proyek ini menggunakan base path `/islamic-burial-ar/` pada konfigurasi Vite dan React Router.
+Proyek ini menggunakan base path `/DafnAR/` pada konfigurasi Vite dan React Router.
 
 ```bash
 npm run build
@@ -152,7 +152,7 @@ npm run deploy
 
 Setelah deployment, buka:
 
-**https://keeaanoo.github.io/islamic-burial-ar/**
+**https://keeaanoo.github.io/DafnAR/**
 
 Pastikan source GitHub Pages telah mengarah ke branch atau alur deployment yang digunakan pada repository.
 
